@@ -1,0 +1,15 @@
+# Byte‑compiled / virtual env
+__pycache__/
+*.py[cod]
+.venv/
+.env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# OS artefacts
+.DS_Store
+Thumbs.db

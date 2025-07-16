@@ -1,0 +1,8 @@
+networkx
+python-louvain
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+matplotlib
